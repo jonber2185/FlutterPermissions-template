@@ -4,6 +4,8 @@
 
 [한국어](README.ko.md)
 
+<img src="./images/home.png" width="240"/>
+
 ---
 
 ## Features
@@ -21,6 +23,57 @@
   - Fetch and display the current latitude/longitude
 - **Biometric Auth**
   - Authenticate using the device's biometric/Face ID/fingerprint sensor
+
+## Screenshots
+
+### Home
+
+<img src="./images/home.png" width="240"/>
+
+A grid menu for navigating to each permission demo.
+
+### Notification
+
+<img src="./images/permission_notification.png" width="240"/>
+
+Notification permission request prompt.
+
+<img src="./images/notification_alarms.png" width="240"/>
+
+Scheduled alarms list — swipe to cancel.
+
+### Calendar
+
+<img src="./images/permission_calendar.png" width="240"/>
+
+Calendar (full access) permission request prompt.
+
+<img src="./images/calendar_events.png" width="240"/>
+
+Upcoming events for the next 7 days.
+
+### Location
+
+<table>
+  <tr>
+    <td align="center"><img src="./images/permission_location.png" width="240"/><br/>Location permission request</td>
+    <td align="center"><img src="./images/permission_location_always.png" width="240"/><br/>"Allow all the time" vs. "Allow only while using the app"</td>
+  </tr>
+</table>
+
+<img src="./images/location_coords.png" width="240"/>
+
+Current latitude/longitude.
+
+### Biometric Auth
+
+<img src="./images/permission_auth.png" width="240"/>
+
+Biometric authentication permission request prompt.
+
+<img src="./images/auth_success.png" width="240"/>
+
+Authenticated state.
 
 ## Tech Stack
 

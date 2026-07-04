@@ -4,6 +4,8 @@
 
 [English](README.md)
 
+<img src="./images/home.png" width="240"/>
+
 ---
 
 ## 주요 기능
@@ -21,6 +23,57 @@
   - 현재 위도/경도 조회 및 표시
 - **Biometric Auth (생체 인증)**
   - 디바이스의 생체 인식(페이스 ID/지문) 센서를 이용한 인증
+
+## 스크린샷
+
+### Home
+
+<img src="./images/home.png" width="240"/>
+
+각 권한 데모로 이동할 수 있는 그리드 메뉴입니다.
+
+### Notification (알림)
+
+<img src="./images/permission_notification.png" width="240"/>
+
+알림 권한 요청 화면입니다.
+
+<img src="./images/notification_alarms.png" width="240"/>
+
+예약된 알람 목록 — 스와이프하여 취소할 수 있습니다.
+
+### Calendar (캘린더)
+
+<img src="./images/permission_calendar.png" width="240"/>
+
+캘린더 전체 접근 권한 요청 화면입니다.
+
+<img src="./images/calendar_events.png" width="240"/>
+
+향후 7일간의 일정 목록입니다.
+
+### Location (위치)
+
+<table>
+  <tr>
+    <td align="center"><img src="./images/permission_location.png" width="240"/><br/>위치 권한 요청</td>
+    <td align="center"><img src="./images/permission_location_always.png" width="240"/><br/>"항상 허용" vs. "앱 사용 중에만 허용"</td>
+  </tr>
+</table>
+
+<img src="./images/location_coords.png" width="240"/>
+
+현재 위도/경도를 표시합니다.
+
+### Biometric Auth (생체 인증)
+
+<img src="./images/permission_auth.png" width="240"/>
+
+생체 인증 권한 요청 화면입니다.
+
+<img src="./images/auth_success.png" width="240"/>
+
+인증 성공 후 상태 화면입니다.
 
 ## 기술 스택
 
